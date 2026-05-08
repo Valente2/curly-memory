@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="menuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing.Primitives, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <assembly alias="System.Drawing.Common" name="System.Drawing.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing.Common" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAIBsAAAEAIAAUDgAAFgAAACgAAAAgAAAANgAAAAEAIAAAAAAAgA0AABILAAASCwAAAAAAAAAA
+        AACAcWL/lIR2/49/cf+Tg3X/j4By/5GAc/+MfW7/j4Jy/4l7bP9gUj//TDwo/049K/9jU0L/cmNT/31u
+        Xv98bV3/dGVW/2dZR/9WRzX/TTwq/0w8Kf9TQjL/VUU4/0Y0LP9LNzD/TDk0/089OP9cS0b/aFpT/4h+
+        fv+gmKz/yMPk/4N2Yv+Rg2//i35q/4d5Zv+HeGj/jX1w/5CAc/+RgnT/bV9O/1FCK/9SQiz/WEo3/21f
+        Tv96alr/dGRT/3BhUP9rXUz/W0w6/0s7KP9FNSD/STkl/z8sHv9BLyH/SDcs/0EuJP9SPjb/Y1BI/2hX
+        S/9mV0T/XVJC/3FsZP94bWn/gXRg/4x/av+ShG//hHZh/39xXv98bF7/kYF0/5SEdv9oWEj/VEYw/1ZH
+        M/9tX03/dmdZ/3JmXf9TRz//UUI1/1dINv9KOif/QzMe/zkoFv80Ixj/KhgW/yYUFP9KOyv/Sjon/08+
+        LP9cSzr/ZFVD/2JUQf9mW0//enZv/2JYSP+CdWH/i35p/4p8Z/+OgGz/j4Fw/49/cf+SgnX/h3do/3Zn
+        V/9mWEf/bF5M/3pqWv90Z1z/q6yt/66xv/90c33/QjUn/zspE/9ALx//WlJQ/4aJlv+hprD/m5qe/1tQ
+        Q/9VRzT/UkMx/1hINv9fTz//XU89/1xNO/9fUUL/ZlhH/39xXf+Iemb/iXto/5GBc/+QgHL/j39y/4l6
+        a/9/cGD/d2hY/3BgUP9pWUz/YVJD/25mW//IzND/ys/d/8fN2P9NPzj/Mh4S/zQjGv+dnKH/1+Ds/9nh
+        5f+pp6P/XU9A/2FTQf9dTjz/XE07/1dINf9ZSjX/VUYw/1dINP9YSTb/hXhk/4l7Zv+HeGf/iHhp/4Nz
+        ZP+BcmP/g3Rk/39vX/9zZVX/YVVJ/3BlX/+Bfnv/rrK1/8jP2//K1eH/oamw/xQGBf8dCQT/LB8Z/6mx
+        tP/S2eX/0NPa/7m6u/9sYlf/Szws/1A/Lf9URTL/VEQx/1JCL/9eTjz/Xk46/19QPP+FeGT/i31p/39y
+        Xf+DdWD/gXNg/4R1Zf+Gd2b/g3Nk/2thVP+Fgn7/x8vR/8nS3f+/yNn/tr7R/7K5z/+eprn/VVZn/1dW
+        ZP+AgIz/rLLA/7zF1P/Cydj/0Nbf/83T0/+KiIH/PC4g/1FBL/9XRjT/XU48/15QP/9iVED/ZFZB/35w
+        XP+Nf2r/hXdi/39xXP9+cVz/fW9c/35wXf9rW03/bWZi/9PX2f/Lz97/uLzU/6qtzP+foMP/mZa7/5uZ
+        vP+QjrP/kZC3/6Khxf+bmbr/oqPD/7S4z//DyNn/0drh/8/U1f9aTkb/SDcn/1hINv9aSzn/XU88/2VY
+        Qv9pW0b/bV9N/3JkUf9zZVL/dmhV/3dpVv9kVkT/V0k2/0IwIf98dnD/2Nvk/7q60f+qqsf/paXF/6Ce
+        wf+dmr7/npnB/4qFrP+IhKr/nJe//5eUuv+al7v/o6LC/7Cxy//Fytf/09na/2hgWP88Kh7/UUEx/1dJ
+        N/9kVUP/YlRA/2BSPf9kVkb/ZFVD/11OPf9aSzn/WEo4/1BBMf9QPzD/OCgX/42Kg/+3vcj/naCz/6ap
+        vP+rrcP/qa7E/6+zy/+sq8//rqrY/66q1/+vrdH/sbLO/6epxf+lpsX/oqTA/6Knuf+9wsf/a2Rf/yoV
+        DP9ALh3/SDgl/04+Lf9VRzX/XU48/3VlV/9wYVD/alxM/1xLQP9KOjD/PzIp/yofFf89NSz/u7y9/73A
+        yf+5vcn/v8XQ/8TJ1f/Jzt3/yc3d/7e51P+pqNT/qajU/7i51v/Izd7/yM/f/77F2f+yuc3/pazA/7O1
+        w/+Ae3v/HA0H/zUlFf9DMhv/TTwn/1VFM/9XSTf/cGJT/3FjU/9jVkb/XVNK/4yHkv+TkaD/gYCM/5ug
+        qv+0u8T/vcTM/8zU2//R2uH/ztff/8/U4v/X3er/0Nbk/73B1P/Cxdn/0NXk/9Hd5v/N1OH/z9Ti/8vS
+        4f/DzNn/wMnS/6Oqrv9BPkL/UUtM/1ZNTP9PQzv/Szsr/2JTQP9sYFH/cGNT/2teTP9uZFX/oZuY/+bo
+        7P/j6PH/1dvp/8DH1f+0vsr/xNDY/8/a4f/R3OP/0d3k/9Lf5v/Q3uX/ytjf/9Dc4//a5+7/2eXs/9Xe
+        5v/U3OX/1N3m/87Y4f+1v8r/ucDL/87U4P/S2OT/2Nzp/6KjrP9aT0L/WEk1/25gUP9vYE7/ZlhG/2BS
+        P/9IOCT/fHJj/+bq5v/Y3+P/0dXi/7q+zv+0ucj/ztTg/9Tb5P/a4ur/2eLq/9Lc5//Q2+f/0+Ho/9nm
+        7P/d5u3/3ebt/9rj6f/T2+L/xc7X/8vS2//c3+b/5Ofr/+Xo6P9ybGT/QTQl/0w9K/9TRDL/YlVF/2JU
+        Qv9eUD7/WUs5/1ZINv84KRb/l5GH/+jw8f/Jz9n/r7DH/7Ozy/+/wNb/v8HV/8jL3v/L0eP/y9Xi/9Lb
+        5//Q2+b/0tzn/9Xe6P/S2eT/zdLh/7/C1P+2uMz/ys7Z/+jr7P/l5uT/YVdO/zUlFv9cTjz/X1E+/2RV
+        Q/9lWEj/aVxJ/2VXRf9gUT//XVA9/11PPf9VSDb/q6mh/9zm4//J0tj/xc3Z/8HJ2P+/xtj/wcjb/8XM
+        3//Gzt//xc3f/8HJ3P/Eyt//yM3d/8fK2v/Kzt3/x8nY/8XG0//h5er/1NPS/2BXTP8vHwr/UUAu/1RD
+        Mv9VRjT/XE07/2dZSP9qXEn/Z1lH/2dZR/9fUT7/WUs5/1BBL/9CNin/rK+p/83Z1/+6wsr/kZip/3yB
+        n/+Dhqv/f4Sh/5Wds/+stsj/u8jY/8rU5P/P2OT/ytTf/87W3f/e4eT/5Ovq/6uqpP88MB//LBwI/0s7
+        Kf9LOyn/RjUj/1FALv9UQzL/YFJA/2BRP/9WSDb/TT4s/1JEMf9VRjT/V0o3/0EzI/9qXVX/y9LT/6Co
+        tP9iYnr/QT5a/0xLZv9xcZH/iZGr/6Wvwf/N2uL/0N/j/9Xi6f/Z5er/1uHi/8jLyf9rZF7/NygY/zwu
+        GP9MPiv/Rjcl/0U2I/9OPiz/VEUz/11PPP9YSjj/Xk89/1JDMf9NPiz/XE07/1tMOv9ZSzn/RDUi/19U
+        RP/Bycf/vsvQ/3eAkf9cX3H/Z2yB/52mvf/Czdr/ydff/9Pg5v/b6On/1uTk/97q6f/Cx8X/XVJI/y8g
+        DP9JOSX/UEEt/15PPf9gU0H/XU48/1pLOf9hU0H/XU89/1NGNP9aSzn/UUIw/19RQP9sXk7/aFtK/2te
+        Tv9aSzn/RTkp/6qsrP/V3+D/yNXb/7fH1P/D0dz/y9ng/83c4v+sucL/rLjC/8vV2P/Y4uL/wMrN/1FO
+        Rv86Kxj/RTcj/0EyHf9FNSD/TT0p/1JCMP9YSTf/YlNB/2xeTP9vYU//bF5O/3RkVP9wYVD/cmNT/3Vm
+        V/91aVr/bWBQ/2JUQf9jV0b/v8DA/+Xs7v/a5eb/2unq/97q6//h6en/1t7h/9Pc4P/b5Of/3efo/8rS
+        1f+ytcf/q6+8/1lWTP9RST3/Vkk+/01ALf9FNiL/TDso/1BALP9ZSjP/XU47/11PPP91Z1X/fm9e/31u
+        X/+Cc2P/fG5e/3BiUf9oWkj/ZVZE/15QPv9zaVn/uLes/9nd3P/j7uz/5u/v/+zw8f/r7/D/4ujp/9Xb
+        2f+cnZf/Vk9E/2BUSf9iVkr/Vks9/2BVR/9tYFL/aFtK/2BRQP9gUj//W004/1dIM/9fUjz/bF5J/4By
+        X/9/cV//fW5e/3lqWv9uYE//aVpI/2pbSv9mV0b/alpL/2paSf9kVUP/d2tb/46Hef+Uj4L/oZyQ/56Z
+        jf+Qin7/cWdW/1BCL/9PQCv/UUAt/1JDLP9YSDT/X1A9/2lcR/9zZVH/cmRR/3VnVP9zZVP/bl9O/2FT
+        QP9iVUH/fW9d/4R2ZP+DdGL/e2xc/3NkVP9qW0v/bl5P/3FiU/9vYFD/cWNS/3doWP95bFz/eWxb/3dp
+        WP9sXUz/ZVVD/2tbSv9uXk7/alxJ/1lMOP9VRzL/VEQw/1NFMP9eUDv/ZllD/2pcR/9qXUj/a15J/3dp
+        Vf9/cF//emxd/3ttXf96a1r/fm9f/35vX/96a1v/d2hY/3NkVP91Zlb/d2hY/3hpWf+EdWT/iHlp/4h6
+        a/+HeWr/emxc/35vYP+DdGX/fm9g/3hpWf97bFz/b2BP/2JTQv9aSzn/WUs5/21fS/9yZVH/eGtW/3tt
+        Wf90ZlL/dGZS/3hrVv97bFr/fG1b/4ByX/+DdWL/fnBd/3xuWv+CdGH/e21a/4FzYP+FdWf/hHVl/4Fy
+        Yv99bl7/hHVl/39wX/9uX07/d2hY/3doV/97bFv/f3Bg/4BxYf+AcGH/g3Rk/39xYf91Zlf/bV9L/3Bi
+        Tv93alX/e25Z/4ByXv+Bc2D/e2xb/3NlUf9sX0n/e21b/4Z5ZP+Bc1//h3pl/4t+af+Je2j/hXhj/4Z4
+        Zv+Cc2H/gXJi/4R1Zf97bVz/altK/2xeTP9yZFH/cGFP/3dpV/91ZVb/eGhZ/3tsXP+CcmP/hHRm/4Fy
+        Yv9yZVH/cmRQ/2teSf9zZVH/gXNf/4l6av+HeGj/fG1c/3VnVf8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+</value>
+  </data>
+</root>
